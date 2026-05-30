@@ -1,0 +1,645 @@
+{
+  "benchmark": "Spider 2.0-DBT",
+  "model": "Qwen3.6-35B-A3B (Unsloth UD-Q5_K_M GGUF)",
+  "hardware": "1x Tesla V100 SXM2 32GB",
+  "score": 0.19117647058823528,
+  "n_correct": 13,
+  "n_total": 68,
+  "n_terminated": 47,
+  "n_missing": 21,
+  "passed_tasks": [
+    "app_reporting002",
+    "asana001",
+    "google_play001",
+    "hive001",
+    "lever001",
+    "maturity001",
+    "mrr001",
+    "playbook001",
+    "quickbooks002",
+    "shopify002",
+    "tickit001",
+    "tickit002",
+    "workday002"
+  ],
+  "config": {
+    "max_steps": 40,
+    "n_ctx": 40960,
+    "raw_ttl_steps": 3,
+    "max_attempts_per_step": 3
+  },
+  "tasks": [
+    {
+      "instance_id": "activity001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 839.1,
+      "peak_prompt_tokens": 12695,
+      "api_calls": 98,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "airbnb001",
+      "final_output": "airbnb.duckdb",
+      "n_steps": 23,
+      "wall_time_sec": 537.3,
+      "peak_prompt_tokens": 11463,
+      "api_calls": 64,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "airbnb002",
+      "final_output": "airbnb.duckdb",
+      "n_steps": 18,
+      "wall_time_sec": 341.2,
+      "peak_prompt_tokens": 9971,
+      "api_calls": 52,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "airport001",
+      "final_output": "airport.duckdb",
+      "n_steps": 32,
+      "wall_time_sec": 784.2,
+      "peak_prompt_tokens": 14622,
+      "api_calls": 87,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "analytics_engineering001",
+      "final_output": "analytics_engineering.duckdb",
+      "n_steps": 39,
+      "wall_time_sec": 1152.9,
+      "peak_prompt_tokens": 17278,
+      "api_calls": 107,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "app_reporting001",
+      "final_output": null,
+      "n_steps": 19,
+      "wall_time_sec": 592.6,
+      "peak_prompt_tokens": 19283,
+      "api_calls": 62,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "app_reporting002",
+      "final_output": "app_reporting.duckdb",
+      "n_steps": 28,
+      "wall_time_sec": 714.6,
+      "peak_prompt_tokens": 13737,
+      "api_calls": 86,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "apple_store001",
+      "final_output": "apple_store.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 961.9,
+      "peak_prompt_tokens": 16832,
+      "api_calls": 89,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "asana001",
+      "final_output": "asana.duckdb",
+      "n_steps": 32,
+      "wall_time_sec": 753.2,
+      "peak_prompt_tokens": 16485,
+      "api_calls": 86,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "asset001",
+      "final_output": "asset.duckdb",
+      "n_steps": 17,
+      "wall_time_sec": 383.5,
+      "peak_prompt_tokens": 10727,
+      "api_calls": 52,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "atp_tour001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1389.5,
+      "peak_prompt_tokens": 17752,
+      "api_calls": 109,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "biketheft001",
+      "final_output": "biketheft.duckdb",
+      "n_steps": 18,
+      "wall_time_sec": 326.2,
+      "peak_prompt_tokens": 8357,
+      "api_calls": 42,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "chinook001",
+      "final_output": "chinook.duckdb",
+      "n_steps": 31,
+      "wall_time_sec": 716.9,
+      "peak_prompt_tokens": 12016,
+      "api_calls": 72,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "divvy001",
+      "final_output": "divvy.duckdb",
+      "n_steps": 31,
+      "wall_time_sec": 697.0,
+      "peak_prompt_tokens": 13113,
+      "api_calls": 78,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "f1001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1148.1,
+      "peak_prompt_tokens": 18401,
+      "api_calls": 119,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "f1002",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1267.3,
+      "peak_prompt_tokens": 16687,
+      "api_calls": 120,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "f1003",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 906.8,
+      "peak_prompt_tokens": 13769,
+      "api_calls": 95,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "flicks001",
+      "final_output": "flicks.duckdb",
+      "n_steps": 20,
+      "wall_time_sec": 312.2,
+      "peak_prompt_tokens": 9630,
+      "api_calls": 50,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "gitcoin001",
+      "final_output": "gitcoin.duckdb",
+      "n_steps": 39,
+      "wall_time_sec": 1002.8,
+      "peak_prompt_tokens": 15701,
+      "api_calls": 100,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "google_ads001",
+      "final_output": "google_ads.duckdb",
+      "n_steps": 19,
+      "wall_time_sec": 417.5,
+      "peak_prompt_tokens": 13865,
+      "api_calls": 56,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "google_play001",
+      "final_output": "google_play.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 1103.4,
+      "peak_prompt_tokens": 20379,
+      "api_calls": 89,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "google_play002",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1443.4,
+      "peak_prompt_tokens": 22322,
+      "api_calls": 118,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "greenhouse001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1469.4,
+      "peak_prompt_tokens": 24828,
+      "api_calls": 114,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "hive001",
+      "final_output": "hive.duckdb",
+      "n_steps": 26,
+      "wall_time_sec": 390.8,
+      "peak_prompt_tokens": 10145,
+      "api_calls": 60,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "hubspot001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1394.9,
+      "peak_prompt_tokens": 20104,
+      "api_calls": 101,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "intercom001",
+      "final_output": null,
+      "n_steps": 35,
+      "wall_time_sec": 1195.5,
+      "peak_prompt_tokens": 17024,
+      "api_calls": 87,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "inzight001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1354.5,
+      "peak_prompt_tokens": 16608,
+      "api_calls": 105,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "jira001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1212.7,
+      "peak_prompt_tokens": 15733,
+      "api_calls": 98,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "lever001",
+      "final_output": "lever.duckdb",
+      "n_steps": 18,
+      "wall_time_sec": 737.0,
+      "peak_prompt_tokens": 23775,
+      "api_calls": 51,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "marketo001",
+      "final_output": "marketo.duckdb",
+      "n_steps": 38,
+      "wall_time_sec": 671.3,
+      "peak_prompt_tokens": 11334,
+      "api_calls": 81,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "maturity001",
+      "final_output": "maturity.duckdb",
+      "n_steps": 14,
+      "wall_time_sec": 182.7,
+      "peak_prompt_tokens": 6627,
+      "api_calls": 36,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "movie_recomm001",
+      "final_output": "movie_recomm.duckdb",
+      "n_steps": 38,
+      "wall_time_sec": 1306.7,
+      "peak_prompt_tokens": 15025,
+      "api_calls": 107,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "mrr001",
+      "final_output": "mrr.duckdb",
+      "n_steps": 20,
+      "wall_time_sec": 372.2,
+      "peak_prompt_tokens": 10209,
+      "api_calls": 53,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "mrr002",
+      "final_output": "mrr.duckdb",
+      "n_steps": 13,
+      "wall_time_sec": 262.2,
+      "peak_prompt_tokens": 9195,
+      "api_calls": 40,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "nba001",
+      "final_output": "nba.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 991.4,
+      "peak_prompt_tokens": 16750,
+      "api_calls": 107,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "netflix001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1140.5,
+      "peak_prompt_tokens": 14658,
+      "api_calls": 103,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "pendo001",
+      "final_output": "pendo.duckdb",
+      "n_steps": 35,
+      "wall_time_sec": 1129.2,
+      "peak_prompt_tokens": 23702,
+      "api_calls": 78,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "playbook001",
+      "final_output": "playbook.duckdb",
+      "n_steps": 14,
+      "wall_time_sec": 219.4,
+      "peak_prompt_tokens": 6679,
+      "api_calls": 36,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "playbook002",
+      "final_output": "playbook.duckdb",
+      "n_steps": 20,
+      "wall_time_sec": 380.5,
+      "peak_prompt_tokens": 10832,
+      "api_calls": 49,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "provider001",
+      "final_output": "provider.duckdb",
+      "n_steps": 27,
+      "wall_time_sec": 904.6,
+      "peak_prompt_tokens": 14435,
+      "api_calls": 82,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "qualtrics001",
+      "final_output": "qualtrics.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 989.7,
+      "peak_prompt_tokens": 21612,
+      "api_calls": 80,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "quickbooks001",
+      "final_output": "quickbooks.duckdb",
+      "n_steps": 34,
+      "wall_time_sec": 707.6,
+      "peak_prompt_tokens": 12559,
+      "api_calls": 81,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "quickbooks002",
+      "final_output": "quickbooks.duckdb",
+      "n_steps": 38,
+      "wall_time_sec": 965.4,
+      "peak_prompt_tokens": 13825,
+      "api_calls": 95,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "quickbooks003",
+      "final_output": "quickbooks.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 912.6,
+      "peak_prompt_tokens": 16994,
+      "api_calls": 86,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "recharge001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1046.3,
+      "peak_prompt_tokens": 15802,
+      "api_calls": 103,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "recharge002",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1394.7,
+      "peak_prompt_tokens": 20639,
+      "api_calls": 103,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "reddit001",
+      "final_output": "reddit.duckdb",
+      "n_steps": 17,
+      "wall_time_sec": 346.1,
+      "peak_prompt_tokens": 10066,
+      "api_calls": 42,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "retail001",
+      "final_output": "retail.duckdb",
+      "n_steps": 25,
+      "wall_time_sec": 363.1,
+      "peak_prompt_tokens": 8507,
+      "api_calls": 56,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "salesforce001",
+      "final_output": "salesforce.duckdb",
+      "n_steps": 32,
+      "wall_time_sec": 942.2,
+      "peak_prompt_tokens": 21307,
+      "api_calls": 83,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "sap001",
+      "final_output": "sap.duckdb",
+      "n_steps": 13,
+      "wall_time_sec": 632.2,
+      "peak_prompt_tokens": 37760,
+      "api_calls": 35,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "scd001",
+      "final_output": "scd.duckdb",
+      "n_steps": 35,
+      "wall_time_sec": 826.3,
+      "peak_prompt_tokens": 18196,
+      "api_calls": 86,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "shopify001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1296.0,
+      "peak_prompt_tokens": 22537,
+      "api_calls": 99,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "shopify002",
+      "final_output": "shopify.duckdb",
+      "n_steps": 31,
+      "wall_time_sec": 867.3,
+      "peak_prompt_tokens": 21208,
+      "api_calls": 80,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "shopify_holistic_reporting001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1602.8,
+      "peak_prompt_tokens": 26338,
+      "api_calls": 108,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "social_media001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1584.2,
+      "peak_prompt_tokens": 18081,
+      "api_calls": 115,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "superstore001",
+      "final_output": "superstore.duckdb",
+      "n_steps": 24,
+      "wall_time_sec": 578.4,
+      "peak_prompt_tokens": 13669,
+      "api_calls": 74,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "synthea001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1149.4,
+      "peak_prompt_tokens": 17255,
+      "api_calls": 104,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "tickit001",
+      "final_output": "tickit.duckdb",
+      "n_steps": 25,
+      "wall_time_sec": 440.6,
+      "peak_prompt_tokens": 10211,
+      "api_calls": 66,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "tickit002",
+      "final_output": "tickit.duckdb",
+      "n_steps": 28,
+      "wall_time_sec": 492.6,
+      "peak_prompt_tokens": 13164,
+      "api_calls": 73,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "tpch001",
+      "final_output": "tpch.duckdb",
+      "n_steps": 24,
+      "wall_time_sec": 459.9,
+      "peak_prompt_tokens": 9802,
+      "api_calls": 61,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "tpch002",
+      "final_output": null,
+      "n_steps": 26,
+      "wall_time_sec": 621.2,
+      "peak_prompt_tokens": 14910,
+      "api_calls": 71,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "twilio001",
+      "final_output": "twilio.duckdb",
+      "n_steps": 22,
+      "wall_time_sec": 452.8,
+      "peak_prompt_tokens": 10069,
+      "api_calls": 59,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "workday001",
+      "final_output": "workday.duckdb",
+      "n_steps": 22,
+      "wall_time_sec": 403.9,
+      "peak_prompt_tokens": 8945,
+      "api_calls": 52,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "workday002",
+      "final_output": "workday.duckdb",
+      "n_steps": 37,
+      "wall_time_sec": 947.9,
+      "peak_prompt_tokens": 14283,
+      "api_calls": 96,
+      "eval_passed": true
+    },
+    {
+      "instance_id": "xero001",
+      "final_output": "xero.duckdb",
+      "n_steps": 33,
+      "wall_time_sec": 839.2,
+      "peak_prompt_tokens": 12784,
+      "api_calls": 79,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "xero_new001",
+      "final_output": "xero_new.duckdb",
+      "n_steps": 24,
+      "wall_time_sec": 595.9,
+      "peak_prompt_tokens": 14164,
+      "api_calls": 61,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "xero_new002",
+      "final_output": "xero_new.duckdb",
+      "n_steps": 26,
+      "wall_time_sec": 636.2,
+      "peak_prompt_tokens": 11911,
+      "api_calls": 67,
+      "eval_passed": false
+    },
+    {
+      "instance_id": "zuora001",
+      "final_output": null,
+      "n_steps": 40,
+      "wall_time_sec": 1031.6,
+      "peak_prompt_tokens": 13565,
+      "api_calls": 105,
+      "eval_passed": false
+    }
+  ]
+}

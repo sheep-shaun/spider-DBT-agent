@@ -1,0 +1,23 @@
+# Python dependencies. Tested with Python 3.10.
+#
+# llama-cpp-python MUST be built with CUDA support to use GPU offload. Without
+# it the wheel is CPU-only and the run is impractically slow (~50× slower).
+#
+# Build with CUDA 12.x:
+#   CMAKE_ARGS="-DGGML_CUDA=on" pip install llama-cpp-python==0.3.23 --no-cache-dir
+#
+# Or, if you have a pre-built wheel for your CUDA / Python combo, use that.
+
+llama-cpp-python==0.3.23
+transformers>=4.40,<5.0
+duckdb>=1.0
+tqdm
+pandas
+
+# For dbt commands run by the agent inside task workspaces:
+dbt-core>=1.7
+dbt-duckdb>=1.7
+
+# Used by fetch_spider2.sh to pull the Google Drive zips with workspace seeds
+# and gold answers (DBT_start_db.zip, dbt_gold.zip).
+gdown
